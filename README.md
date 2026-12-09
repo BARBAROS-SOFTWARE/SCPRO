@@ -1,3 +1,4 @@
+<img width="2048" height="2048" alt="SCPRO" src="https://github.com/user-attachments/assets/9669a38d-0e84-422e-93c3-3e156c6cddc8" />
 <div align="center">
   <img src="SCPRO.jpeg" alt="SCPRO" width="210" />
   <h1>SCPRO</h1>
