@@ -1,10 +1,9 @@
-<img width="210" height="210" alt="SCPRO" src="https://github.com/user-attachments/assets/9669a38d-0e84-422e-93c3-3e156c6cddc8" />
 <div align="center">
-  <img src="SCPRO.jpeg" alt="SCPRO" width="210" />
+  <img src="https://github.com/user-attachments/assets/9669a38d-0e84-422e-93c3-3e156c6cddc8" alt="SCPRO" width="130" />
   <h1>SCPRO</h1>
   <p><strong>Android Screen Mirroring, File Management &amp; Hardware Control Center for Windows</strong></p>
 
-  ![Version](https://img.shields.io/badge/Version-1.0-7c3aed?style=for-the-badge)
+  ![Version](https://img.shields.io/badge/version-1.0-7c3aed?style=for-the-badge)
   ![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)
   ![Scrcpy](https://img.shields.io/badge/Scrcpy-Bundled-00a8b5?style=for-the-badge&logo=android&logoColor=white)
   ![Developer](https://img.shields.io/badge/BARBAROS-SOFTWARE-111827?style=for-the-badge)
